@@ -1,0 +1,27 @@
+{
+  "_nota": "EXEMPLO FICTICIO para mostrar o formato. Nenhum numero aqui e real.",
+  "meta_receita_anual": 100000000,
+  "anos_ate_meta": 7,
+  "oportunidades": [
+    {
+      "nome": "Exemplo A - SaaS self-service B2B",
+      "notas": {"demanda": 4, "distribuicao": 7, "margem": 9, "autonomia": 8,
+                "diferenciacao": 5, "recursos": 6, "regulacao": 7},
+      "justificacao": {"demanda": "ESTIMATIVA: sem pagamentos reais ainda"},
+      "fontes": [],
+      "economia": {"preco_anual_por_cliente": 1200, "margem_bruta": 0.82,
+                   "churn_mensal": 0.025, "cac": 450,
+                   "colaboradores_na_meta": 60, "evidencia_real": false}
+    },
+    {
+      "nome": "Exemplo B - servico com muita mao de obra",
+      "notas": {"demanda": 7, "distribuicao": 4, "margem": 4, "autonomia": 2,
+                "diferenciacao": 6, "recursos": 8, "regulacao": 5},
+      "justificacao": {"demanda": "ESTIMATIVA"},
+      "fontes": [],
+      "economia": {"preco_anual_por_cliente": 24000, "margem_bruta": 0.45,
+                   "churn_mensal": 0.02, "cac": 6000,
+                   "colaboradores_na_meta": 400, "evidencia_real": false}
+    }
+  ]
+}
